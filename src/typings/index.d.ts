@@ -8,7 +8,7 @@ export type PresenceData = {
     interval: number;
 };
 
-declare module "@sapphire/framework" {
+declare module "@sapphire/pieces" {
     interface Container {
         config: typeof config;
         messageResponseTracker: MessageResponseTracker;

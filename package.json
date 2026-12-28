@@ -35,6 +35,7 @@
     "dependencies": {
         "@sapphire/decorators": "^7.0.0",
         "@sapphire/framework": "^6.0.0",
+        "@sapphire/pieces": "^5.0.2",
         "@stegripe/command-context": "^1.2.0",
         "@stegripe/pino-logger": "^1.2.0",
         "date-fns": "^4.4.0",
